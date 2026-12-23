@@ -10,7 +10,7 @@ for block in re.findall(r"<article\b.*?</article>", page, re.S):
     repo = re.search(r"<h2.*?href=\"/([^\"]+)\"", block, re.S)
     if not repo:
         continue
-    desc = re.search(r"<p[^>]*>(.*?)</p>", block, re.S)
+    desc = re.search(r"<p\b[^>]*>(.*?)</p>", block, re.S)
     stars = re.search(r"([\d,]+)\s+stars today", block)
     note = [clean(desc.group(1))] if desc else []
     if stars:
