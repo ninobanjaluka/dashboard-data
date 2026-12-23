@@ -1,80 +1,90 @@
 {
- "updated": "2026-12-23T14:41:10.528589+00:00",
+ "updated": "2026-12-23T21:15:28.845875+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Undocumented Hacker News Features",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "note": "Hacker News, 125 points"
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "note": "Hacker News, 642 points"
   },
   {
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "note": "Hacker News, 919 points"
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "note": "Hacker News, 215 points"
+  },
+  {
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "note": "Hacker News, 48 points"
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "note": "Hacker News, 226 points"
+  },
+  {
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "note": "Hacker News, 40 points"
   },
   {
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "url": "https://github.com/erfanzar/inferrex",
-   "note": "Hacker News, 38 points"
+   "note": "Hacker News, 278 points"
   },
   {
-   "title": "Companies Race to Make Their Cochlear Implants Invisible",
-   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "note": "Hacker News, 29 points"
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "note": "Hacker News, 75 points"
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "note": "Hacker News, 47 points"
+  },
+  {
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "note": "Hacker News, 79 points"
+  },
+  {
+   "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+   "url": "https://github.com/manurueda/dardo",
+   "note": "Hacker News, 39 points"
+  },
+  {
+   "title": "The Technobenedictine Way",
+   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+   "note": "Hacker News, 18 points"
   },
   {
    "title": "Moonshot Kimi 3.2 Flash",
    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "note": "Hacker News, 285 points"
+   "note": "Hacker News, 438 points"
   },
   {
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "note": "Hacker News, 282 points"
+   "title": "What the hell happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "note": "Lobsters"
   },
   {
-   "title": "The Great AI Freakout Is Coming",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "note": "Hacker News, 54 points"
+   "title": "Please just email me security reports",
+   "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+   "note": "Lobsters"
   },
   {
-   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "note": "Hacker News, 280 points"
+   "title": "Radicle 1.11.0",
+   "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+   "note": "Lobsters"
   },
   {
-   "title": "The UK Web Archive: continuing our work behind the scenes",
-   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "note": "Hacker News, 31 points"
-  },
-  {
-   "title": "Baldur's Gate II",
-   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "note": "Hacker News, 193 points"
-  },
-  {
-   "title": "Making sense of Anthropic's crypto dump",
-   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-   "note": "Hacker News, 25 points"
-  },
-  {
-   "title": "Ask HN: What is your experience with DeepSeek harness?",
-   "url": "https://news.ycombinator.com/item?id=51021542",
-   "note": "Hacker News, 76 points"
+   "title": "The Shellvetica Font Operating System",
+   "url": "https://eieio.games/shellvetica/",
+   "note": "Lobsters"
   },
   {
    "title": "The Rising Cost of Securing hyper",
    "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "AI in programming languages theory: a position paper",
-   "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-   "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
    "note": "Lobsters"
   },
   {
@@ -83,23 +93,23 @@
    "note": "Lobsters"
   },
   {
-   "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
-   "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Predictive store forwarding on Zen 3",
-   "url": "https://hexrat.cc/pages/blog/2026_12_23",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Building a Recovery App with AI, Carefully",
-   "url": "https://dev.to/eleftheriabatsou/building-a-recovery-app-with-ai-carefully-4hn6",
+   "title": "The DEV Gift Exchange is now open!",
+   "url": "https://dev.to/javz/the-dev-gift-exchange-is-now-open-51p6",
    "note": "dev.to"
   },
   {
-   "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
-   "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+   "title": "I Built an Agentic Video Editor Without Reading the Code",
+   "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+   "note": "dev.to"
+  },
+  {
+   "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+   "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+   "note": "dev.to"
+  },
+  {
+   "title": "How to Stop Proving the Wrong Bug Theory",
+   "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
    "note": "dev.to"
   },
   {
@@ -108,18 +118,8 @@
    "note": "dev.to"
   },
   {
-   "title": "I run four agents from four files. Here is every line of the setup.",
-   "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
-   "note": "dev.to"
-  },
-  {
-   "title": "I gave OpenClaw a broken checkout and took away its shell",
-   "url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie",
-   "note": "dev.to"
-  },
-  {
-   "title": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
-   "url": "https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9",
+   "title": "React ref is null but the element is in the DOM?",
+   "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
    "note": "dev.to"
   }
  ]
