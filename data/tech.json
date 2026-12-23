@@ -1,0 +1,126 @@
+{
+ "updated": "2026-12-23T14:41:10.528589+00:00",
+ "ok": true,
+ "items": [
+  {
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "note": "Hacker News, 125 points"
+  },
+  {
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "note": "Hacker News, 919 points"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "note": "Hacker News, 38 points"
+  },
+  {
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "note": "Hacker News, 29 points"
+  },
+  {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "note": "Hacker News, 285 points"
+  },
+  {
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "note": "Hacker News, 282 points"
+  },
+  {
+   "title": "The Great AI Freakout Is Coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "note": "Hacker News, 54 points"
+  },
+  {
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "note": "Hacker News, 280 points"
+  },
+  {
+   "title": "The UK Web Archive: continuing our work behind the scenes",
+   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+   "note": "Hacker News, 31 points"
+  },
+  {
+   "title": "Baldur's Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "note": "Hacker News, 193 points"
+  },
+  {
+   "title": "Making sense of Anthropic's crypto dump",
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+   "note": "Hacker News, 25 points"
+  },
+  {
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "note": "Hacker News, 76 points"
+  },
+  {
+   "title": "The Rising Cost of Securing hyper",
+   "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "AI in programming languages theory: a position paper",
+   "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+   "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+   "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Predictive store forwarding on Zen 3",
+   "url": "https://hexrat.cc/pages/blog/2026_12_23",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Building a Recovery App with AI, Carefully",
+   "url": "https://dev.to/eleftheriabatsou/building-a-recovery-app-with-ai-carefully-4hn6",
+   "note": "dev.to"
+  },
+  {
+   "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+   "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+   "note": "dev.to"
+  },
+  {
+   "title": "Software Forged in Fire",
+   "url": "https://dev.to/startupcafe/software-forged-in-fire-3cdl",
+   "note": "dev.to"
+  },
+  {
+   "title": "I run four agents from four files. Here is every line of the setup.",
+   "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+   "note": "dev.to"
+  },
+  {
+   "title": "I gave OpenClaw a broken checkout and took away its shell",
+   "url": "https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie",
+   "note": "dev.to"
+  },
+  {
+   "title": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
+   "url": "https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9",
+   "note": "dev.to"
+  }
+ ]
+}
