@@ -1,0 +1,12 @@
+name: news
+on:
+  schedule:
+    - cron: "37 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  agent:
+    uses: ./.github/workflows/run.yml
+    with:
+      agent: news

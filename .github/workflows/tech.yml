@@ -1,0 +1,12 @@
+name: tech
+on:
+  schedule:
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  agent:
+    uses: ./.github/workflows/run.yml
+    with:
+      agent: tech

@@ -1,0 +1,27 @@
+name: run-agent
+on:
+  workflow_call:
+    inputs:
+      agent: { required: true, type: string }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: agent-${{ inputs.agent }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 agents/${{ inputs.agent }}.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/${{ inputs.agent }}.json
+          git diff --cached --quiet && exit 0
+          git commit -m "update ${{ inputs.agent }}"
+          for n in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((n * 5))
+          done
+          exit 1
