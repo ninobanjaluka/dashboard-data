@@ -1,81 +1,81 @@
 {
- "updated": "2026-12-23T14:47:47.598765+00:00",
+ "updated": "2026-12-24T12:49:05.620485+00:00",
  "ok": true,
  "items": [
   {
-   "title": "NVIDIA/NOCA",
-   "url": "https://github.com/NVIDIA/NOCA",
-   "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. 2,976 stars today"
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 1,267 stars today"
   },
   {
-   "title": "google/GNM",
-   "url": "https://github.com/google/GNM",
-   "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. 1,059 stars today"
-  },
-  {
-   "title": "deepseek-ai/3FS",
-   "url": "https://github.com/deepseek-ai/3FS",
-   "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 494 stars today"
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos. 550 stars today"
   },
   {
    "title": "google/skills",
    "url": "https://github.com/google/skills",
-   "note": "Agent Skills for Google products and technologies. 430 stars today"
+   "note": "Agent Skills for Google products and technologies. 265 stars today"
   },
   {
-   "title": "sickn33/agentic-awesome-skills",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "note": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. 539 stars today"
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "note": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. 1,654 stars today"
   },
   {
-   "title": "HKUDS/Vibe-Trading",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "note": "\"Vibe-Trading: Your Personal Trading Agent\". 744 stars today"
+   "title": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "note": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI. 424 stars today"
   },
   {
-   "title": "NVIDIA/garak",
-   "url": "https://github.com/NVIDIA/garak",
-   "note": "the LLM vulnerability scanner. 508 stars today"
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "note": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. 3,007 stars today"
   },
   {
-   "title": "google-research/harness2",
-   "url": "https://github.com/google-research/harness2",
-   "note": "839 stars today"
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. 851 stars today"
+  },
+  {
+   "title": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "note": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. 146 stars today"
+  },
+  {
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "note": "real time face swap and one-click video deepfake with only a single image. 447 stars today"
   },
   {
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
-   "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. 419 stars today"
+   "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. 440 stars today"
   },
   {
-   "title": "openhackai/OpenHack",
-   "url": "https://github.com/openhackai/OpenHack",
-   "note": "The #1 Open Source Pentest Harness. 821 stars today"
-  },
-  {
-   "title": "MengTo/Skills",
-   "url": "https://github.com/MengTo/Skills",
-   "note": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. 571 stars today"
-  },
-  {
-   "title": "1jehuang/jcode",
-   "url": "https://github.com/1jehuang/jcode",
-   "note": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows. 269 stars today"
-  },
-  {
-   "title": "twbs/bootstrap",
-   "url": "https://github.com/twbs/bootstrap",
-   "note": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. 310 stars today"
-  },
-  {
-   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 1,255 stars today"
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "note": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]. 80 stars today"
   },
   {
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
-   "note": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. 648 stars today"
+   "note": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. 378 stars today"
+  },
+  {
+   "title": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "note": "Public repository for Agent Skills. 417 stars today"
+  },
+  {
+   "title": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "note": "The best way to control Claude Code, Codex and more from any computer or phone. 1,050 stars today"
+  },
+  {
+   "title": "anthropics/sandbox-runtime",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "note": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. 429 stars today"
   }
  ]
 }
