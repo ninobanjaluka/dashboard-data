@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-24T02:27:24.405079+00:00",
+ "updated": "2026-12-24T11:22:31.175536+00:00",
  "ok": true,
  "items": [
   {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "note": "Hacker News, 425 points"
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "note": "Hacker News, 387 points"
   },
   {
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
-   "note": "Hacker News, 945 points"
+   "note": "Hacker News, 1156 points"
   },
   {
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "note": "Hacker News, 232 points"
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "note": "Hacker News, 58 points"
   },
   {
-   "title": "I Stand with ASML",
-   "url": "https://lithowar.com/stand-with-asml/",
-   "note": "Hacker News, 89 points"
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "note": "Hacker News, 22 points"
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "note": "Hacker News, 741 points"
+  },
+  {
+   "title": "New Inkling Interaction Model",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "note": "Hacker News, 94 points"
+  },
+  {
+   "title": "The PalmPilot was a software wonderland–no app store required",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "note": "Hacker News, 170 points"
   },
   {
    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "url": "https://devin.ai/blog/neon-vs-opus",
-   "note": "Hacker News, 106 points"
+   "note": "Hacker News, 375 points"
+  },
+  {
+   "title": "Ugly (But Fast) Dot Product",
+   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+   "note": "Hacker News, 57 points"
   },
   {
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "note": "Hacker News, 352 points"
+   "note": "Hacker News, 449 points"
   },
   {
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-   "note": "Hacker News, 116 points"
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "note": "Hacker News, 498 points"
   },
   {
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "note": "Hacker News, 136 points"
-  },
-  {
-   "title": "Paged Out Issue #10 [pdf]",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "note": "Hacker News, 146 points"
-  },
-  {
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "note": "Hacker News, 440 points"
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "note": "Hacker News, 7 points"
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "note": "Hacker News, 304 points"
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "note": "Hacker News, 40 points"
   },
   {
    "title": "What the hell happened to SkyMall's IP addresses?",
@@ -70,6 +70,11 @@
   {
    "title": "The Shellvetica Font Operating System",
    "url": "https://eieio.games/shellvetica/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Hundreds of papers include randomly generated data (follow-up)",
+   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
    "note": "Lobsters"
   },
   {
@@ -88,11 +93,6 @@
    "note": "Lobsters"
   },
   {
-   "title": "Predictive store forwarding on Zen 3",
-   "url": "https://hexrat.cc/pages/blog/2026_12_23",
-   "note": "Lobsters"
-  },
-  {
    "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
    "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
    "note": "dev.to"
@@ -103,13 +103,13 @@
    "note": "dev.to"
   },
   {
-   "title": "How to Stop Proving the Wrong Bug Theory",
-   "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
+   "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+   "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
    "note": "dev.to"
   },
   {
-   "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
-   "url": "https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590",
+   "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+   "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
    "note": "dev.to"
   },
   {
@@ -118,8 +118,8 @@
    "note": "dev.to"
   },
   {
-   "title": "React ref is null but the element is in the DOM?",
-   "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+   "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
+   "url": "https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590",
    "note": "dev.to"
   }
  ]
