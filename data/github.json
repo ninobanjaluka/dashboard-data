@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-25T12:39:49.081191+00:00",
+ "updated": "2026-12-26T11:57:29.939268+00:00",
  "ok": true,
  "items": [
   {
-   "title": "ccch1mneyyy/dsh-Go",
-   "url": "https://github.com/ccch1mneyyy/dsh-Go",
-   "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。. 2,386 stars today"
-  },
-  {
-   "title": "google-gemini/demolab",
-   "url": "https://github.com/google-gemini/demolab",
-   "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos. 882 stars today"
-  },
-  {
-   "title": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. 455 stars today"
-  },
-  {
-   "title": "mlflow/mlflow",
-   "url": "https://github.com/mlflow/mlflow",
-   "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. 95 stars today"
-  },
-  {
-   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 1,963 stars today"
-  },
-  {
-   "title": "kalil0321/reverse-api-engineer",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. 1,522 stars today"
-  },
-  {
-   "title": "Gamer92000/echo-dot-assist",
-   "url": "https://github.com/Gamer92000/echo-dot-assist",
-   "note": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. 308 stars today"
-  },
-  {
-   "title": "ccch1mneyyy/dsh-TUI",
-   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-   "note": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装. 55 stars today"
-  },
-  {
-   "title": "pydantic/monty",
-   "url": "https://github.com/pydantic/monty",
-   "note": "A secure Python sandbox, written in Rust, for code written by AI. 281 stars today"
-  },
-  {
-   "title": "armanlife/arman-vpn-client",
-   "url": "https://github.com/armanlife/arman-vpn-client",
-   "note": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. 396 stars today"
-  },
-  {
-   "title": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "note": "The Open Standard for Generative UI. 301 stars today"
-  },
-  {
-   "title": "BerriAI/litellm",
-   "url": "https://github.com/BerriAI/litellm",
-   "note": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]. 267 stars today"
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达. 950 stars today"
   },
   {
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 127 stars today"
+   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 142 stars today"
   },
   {
-   "title": "pingdotgg/t3code",
-   "url": "https://github.com/pingdotgg/t3code",
-   "note": "The best way to control Claude Code, Codex and more from any computer or phone. 1,283 stars today"
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 1,962 stars today"
+  },
+  {
+   "title": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "note": "Google's Operations Research tools:. 127 stars today"
+  },
+  {
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. 1,504 stars today"
+  },
+  {
+   "title": "anthropics/claude-code-action",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "note": "251 stars today"
+  },
+  {
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "note": "The Open Standard for Generative UI. 354 stars today"
+  },
+  {
+   "title": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. 469 stars today"
+  },
+  {
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos. 870 stars today"
+  },
+  {
+   "title": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "note": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. 1,180 stars today"
+  },
+  {
+   "title": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "note": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. 33 stars today"
+  },
+  {
+   "title": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "note": "An open source design system that's fully customizable and agent ready. 271 stars today"
+  },
+  {
+   "title": "RxinnotRstar/Rxinns-video-museum",
+   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "note": "收录某些奇怪的视频。. 1,526 stars today"
+  },
+  {
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. 51 stars today"
   }
  ]
 }
