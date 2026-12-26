@@ -1,110 +1,105 @@
 {
- "updated": "2026-12-26T12:51:23.423148+00:00",
+ "updated": "2026-12-26T18:47:32.241494+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "note": "Hacker News, 68 points"
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "note": "Hacker News, 308 points"
+  },
+  {
+   "title": "Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "note": "Hacker News, 587 points"
+  },
+  {
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "note": "Hacker News, 47 points"
+  },
+  {
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "note": "Hacker News, 34 points"
+  },
+  {
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "note": "Hacker News, 71 points"
+  },
+  {
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "note": "Hacker News, 236 points"
+  },
+  {
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "note": "Hacker News, 78 points"
+  },
+  {
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "note": "Hacker News, 31 points"
+  },
+  {
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com",
+   "note": "Hacker News, 79 points"
+  },
+  {
+   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "note": "Hacker News, 13 points"
+  },
+  {
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "note": "Hacker News, 45 points"
+  },
+  {
+   "title": "Building a Private AI Homelab",
+   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+   "note": "Hacker News, 28 points"
+  },
+  {
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://alexwlchan.net/2026/static-git/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Glibc cbrt is not monotonic",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "note": "Lobsters"
   },
   {
    "title": "Freenet 1.0",
    "url": "https://freenet.org/about/news/freenet-1-0/",
-   "note": "Hacker News, 1228 points"
-  },
-  {
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51053147",
-   "note": "Hacker News, 474 points"
-  },
-  {
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "note": "Hacker News, 554 points"
-  },
-  {
-   "title": "Happy Eyeballs v3 in Firefox",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "note": "Hacker News, 91 points"
-  },
-  {
-   "title": "London's facial recognition cameras blur the lines between security and privacy",
-   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-   "note": "Hacker News, 46 points"
-  },
-  {
-   "title": "Thin NbP wires outperform copper in computer chips",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-   "note": "Hacker News, 99 points"
-  },
-  {
-   "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-   "url": "https://9mothers.com/careers",
-   "note": "Hacker News, 1 points"
-  },
-  {
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "note": "Hacker News, 388 points"
-  },
-  {
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "note": "Hacker News, 89 points"
-  },
-  {
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "note": "Hacker News, 190 points"
-  },
-  {
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "note": "Hacker News, 262 points"
-  },
-  {
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
    "note": "Lobsters"
   },
   {
-   "title": "The Grug Brained AI-Developer: An LLM appendix",
-   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "title": "Moonotype, a font that runs Lua",
+   "url": "https://moonotype.jross.dev/",
    "note": "Lobsters"
   },
   {
-   "title": "backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "title": "Static site hosting, only slightly overengineered",
+   "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
    "note": "Lobsters"
   },
   {
-   "title": "My vibe-coded Go WiFi supplicant gets me online",
-   "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+   "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
    "note": "Lobsters"
   },
   {
-   "title": "Comparing parallel functional array languages: Programming and performance",
-   "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-   "note": "Lobsters"
-  },
-  {
-   "title": "C3 0.8.7 Released",
-   "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "What was your win this week!?",
-   "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+   "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+   "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
    "note": "dev.to"
   },
   {
-   "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
-   "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
-   "note": "dev.to"
-  },
-  {
-   "title": "i Was Learning Programming Wrong for 4 Years",
-   "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+   "title": "Nobody Talks About How Lonely It Feels to Build Something From Nothing",
+   "url": "https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5",
    "note": "dev.to"
   },
   {
@@ -118,8 +113,13 @@
    "note": "dev.to"
   },
   {
-   "title": "The Pillars of Cryptographic Security",
-   "url": "https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6",
+   "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+   "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
+   "note": "dev.to"
+  },
+  {
+   "title": "The Underrated Luxury of Having Time to Think.",
+   "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
    "note": "dev.to"
   }
  ]
