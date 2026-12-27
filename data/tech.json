@@ -1,70 +1,70 @@
 {
- "updated": "2026-12-27T13:01:40.653115+00:00",
+ "updated": "2026-12-27T18:49:31.595176+00:00",
  "ok": true,
  "items": [
   {
-   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "note": "Hacker News, 132 points"
+  },
+  {
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "note": "Hacker News, 212 points"
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "note": "Hacker News, 224 points"
+  },
+  {
+   "title": "New Collision Attacks on SHA-512",
    "url": "https://eprint.iacr.org/2026/3595",
-   "note": "Hacker News, 114 points"
+   "note": "Hacker News, 410 points"
+  },
+  {
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "note": "Hacker News, 199 points"
+  },
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "note": "Hacker News, 100 points"
   },
   {
    "title": "Asahi Linux Progress Linux 7.4",
    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "note": "Hacker News, 106 points"
-  },
-  {
-   "title": "Dav1d 1.6.0 Concorde",
-   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-   "note": "Hacker News, 169 points"
-  },
-  {
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "note": "Hacker News, 1083 points"
-  },
-  {
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "note": "Hacker News, 388 points"
+   "note": "Hacker News, 340 points"
   },
   {
    "title": "I spent 4 days trying to fake a human mouse",
    "url": "https://sylvestre.dev/blog/human-mouse-movement",
-   "note": "Hacker News, 60 points"
+   "note": "Hacker News, 247 points"
   },
   {
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "note": "Hacker News, 170 points"
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "note": "Hacker News, 69 points"
   },
   {
-   "title": "He was one of the World's most wanted men. So he bought a west African country",
-   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-   "note": "Hacker News, 12 points"
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "note": "Hacker News, 235 points"
   },
   {
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "note": "Hacker News, 121 points"
+   "title": "Predictive store forwarding on Zen 3",
+   "url": "https://hexrat.cc/pages/blog/2026_12_23",
+   "note": "Hacker News, 8 points"
   },
   {
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-   "note": "Hacker News, 82 points"
-  },
-  {
-   "title": "Dither is a programming language for creative coding",
-   "url": "https://dither-lang.netlify.app/",
-   "note": "Hacker News, 116 points"
-  },
-  {
-   "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-   "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-   "note": "Hacker News, 34 points"
-  },
-  {
-   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "note": "Hacker News, 510 points"
+  },
+  {
+   "title": "\"Goodbye, World!\" A funeral for coding",
+   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
    "note": "Lobsters"
   },
   {
@@ -78,18 +78,18 @@
    "note": "Lobsters"
   },
   {
-   "title": "Publishing Git repos with a static site generator",
-   "url": "https://alexwlchan.net/2026/static-git/",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+   "url": "https://chunkofcoal.com/posts/gpu-json/",
    "note": "Lobsters"
   },
   {
-   "title": "Glibc cbrt is not monotonic",
-   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "title": "40C3: Model Citizens Streaming",
+   "url": "https://streaming.media.ccc.de/40c3",
    "note": "Lobsters"
   },
   {
-   "title": "Moonotype, a font that runs Lua",
-   "url": "https://moonotype.jross.dev/",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
    "note": "Lobsters"
   },
   {
@@ -98,8 +98,13 @@
    "note": "dev.to"
   },
   {
-   "title": "Portfolio Museum Night 🌙🏛️",
-   "url": "https://dev.to/necoz/portfolio-museum-night-4jhp",
+   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "note": "dev.to"
+  },
+  {
+   "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
+   "url": "https://dev.to/akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
    "note": "dev.to"
   },
   {
@@ -108,18 +113,13 @@
    "note": "dev.to"
   },
   {
-   "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
-   "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+   "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+   "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
    "note": "dev.to"
   },
   {
-   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-   "note": "dev.to"
-  },
-  {
-   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
-   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+   "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+   "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
    "note": "dev.to"
   }
  ]
