@@ -1,76 +1,66 @@
 {
- "updated": "2026-12-26T11:57:29.939268+00:00",
+ "updated": "2026-12-27T12:09:03.493293+00:00",
  "ok": true,
  "items": [
   {
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
-   "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达. 950 stars today"
+   "note": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达. 1,578 stars today"
   },
   {
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 142 stars today"
+   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 770 stars today"
   },
   {
-   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 1,962 stars today"
-  },
-  {
-   "title": "google/or-tools",
-   "url": "https://github.com/google/or-tools",
-   "note": "Google's Operations Research tools:. 127 stars today"
-  },
-  {
-   "title": "kalil0321/reverse-api-engineer",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. 1,504 stars today"
-  },
-  {
-   "title": "anthropics/claude-code-action",
-   "url": "https://github.com/anthropics/claude-code-action",
-   "note": "251 stars today"
-  },
-  {
-   "title": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "note": "The Open Standard for Generative UI. 354 stars today"
-  },
-  {
-   "title": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. 469 stars today"
-  },
-  {
-   "title": "google-gemini/demolab",
-   "url": "https://github.com/google-gemini/demolab",
-   "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos. 870 stars today"
-  },
-  {
-   "title": "future-agi/future-agi",
-   "url": "https://github.com/future-agi/future-agi",
-   "note": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. 1,180 stars today"
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "note": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. 1,925 stars today"
   },
   {
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
-   "note": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. 33 stars today"
+   "note": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. 679 stars today"
   },
   {
-   "title": "meta/astryx",
-   "url": "https://github.com/meta/astryx",
-   "note": "An open source design system that's fully customizable and agent ready. 271 stars today"
-  },
-  {
-   "title": "RxinnotRstar/Rxinns-video-museum",
-   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-   "note": "收录某些奇怪的视频。. 1,526 stars today"
+   "title": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "note": "Google's Operations Research tools:. 645 stars today"
   },
   {
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
-   "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. 51 stars today"
+   "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. 962 stars today"
+  },
+  {
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos. 505 stars today"
+  },
+  {
+   "title": "openai/whisper",
+   "url": "https://github.com/openai/whisper",
+   "note": "Robust Speech Recognition via Large-Scale Weak Supervision. 148 stars today"
+  },
+  {
+   "title": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "note": "We're rebuilding and open-sourcing the world’s software from scratch. 1,465 stars today"
+  },
+  {
+   "title": "agegr/pi-web",
+   "url": "https://github.com/agegr/pi-web",
+   "note": "Web UI for the pi coding agent. 196 stars today"
+  },
+  {
+   "title": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "note": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. 46 stars today"
+  },
+  {
+   "title": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "note": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. 208 stars today"
   }
  ]
 }
