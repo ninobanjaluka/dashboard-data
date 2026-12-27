@@ -1,70 +1,80 @@
 {
- "updated": "2026-12-27T05:31:27.890252+00:00",
+ "updated": "2026-12-27T13:01:40.653115+00:00",
  "ok": true,
  "items": [
   {
+   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "note": "Hacker News, 114 points"
+  },
+  {
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "note": "Hacker News, 106 points"
+  },
+  {
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "note": "Hacker News, 169 points"
+  },
+  {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "note": "Hacker News, 910 points"
+   "note": "Hacker News, 1083 points"
   },
   {
    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "note": "Hacker News, 128 points"
+   "note": "Hacker News, 388 points"
   },
   {
-   "title": "New Model Decay",
-   "url": "https://jeremycai.com/writing/new-model-decay",
-   "note": "Hacker News, 13 points"
+   "title": "I spent 4 days trying to fake a human mouse",
+   "url": "https://sylvestre.dev/blog/human-mouse-movement",
+   "note": "Hacker News, 60 points"
   },
   {
-   "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "note": "Hacker News, 170 points"
+  },
+  {
+   "title": "He was one of the World's most wanted men. So he bought a west African country",
+   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "note": "Hacker News, 12 points"
+  },
+  {
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "note": "Hacker News, 17 points"
+   "note": "Hacker News, 121 points"
+  },
+  {
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+   "note": "Hacker News, 82 points"
   },
   {
    "title": "Dither is a programming language for creative coding",
    "url": "https://dither-lang.netlify.app/",
-   "note": "Hacker News, 20 points"
+   "note": "Hacker News, 116 points"
   },
   {
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "url": "https://news.ycombinator.com/item?id=51061881",
-   "note": "Hacker News, 1521 points"
-  },
-  {
-   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-   "note": "Hacker News, 41 points"
-  },
-  {
-   "title": "Show HN: An ESP32 Car Gauge",
-   "url": "https://github.com/zhengnanli/round-gauge",
-   "note": "Hacker News, 35 points"
-  },
-  {
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "note": "Hacker News, 162 points"
-  },
-  {
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "note": "Hacker News, 142 points"
-  },
-  {
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "note": "Hacker News, 7 points"
-  },
-  {
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "note": "Hacker News, 289 points"
+   "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+   "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+   "note": "Hacker News, 34 points"
   },
   {
    "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Asahi Linux Progress Report: Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "conflagrate.software",
+   "url": "https://conflagrate.software",
    "note": "Lobsters"
   },
   {
@@ -83,33 +93,13 @@
    "note": "Lobsters"
   },
   {
-   "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-   "note": "Lobsters"
-  },
-  {
-   "title": "News/Merry Christmas 2026! NEVER SEEN",
-   "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-   "note": "Lobsters"
-  },
-  {
-   "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
-   "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+   "title": "🛡️ Meet the Armoured Adventurers",
+   "url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
    "note": "dev.to"
   },
   {
-   "title": "Nobody Talks About How Lonely It Feels to Build Something From Nothing",
-   "url": "https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5",
-   "note": "dev.to"
-  },
-  {
-   "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
-   "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
-   "note": "dev.to"
-  },
-  {
-   "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
-   "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
+   "title": "Portfolio Museum Night 🌙🏛️",
+   "url": "https://dev.to/necoz/portfolio-museum-night-4jhp",
    "note": "dev.to"
   },
   {
@@ -118,8 +108,18 @@
    "note": "dev.to"
   },
   {
-   "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
-   "url": "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0",
+   "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+   "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+   "note": "dev.to"
+  },
+  {
+   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "note": "dev.to"
+  },
+  {
+   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
    "note": "dev.to"
   }
  ]
