@@ -1,66 +1,71 @@
 {
- "updated": "2026-12-26T23:35:52.520853+00:00",
+ "updated": "2026-12-27T05:31:27.890252+00:00",
  "ok": true,
  "items": [
   {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "note": "Hacker News, 688 points"
+   "note": "Hacker News, 910 points"
   },
   {
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "note": "Hacker News, 89 points"
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "note": "Hacker News, 128 points"
   },
   {
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "note": "Hacker News, 99 points"
+   "title": "New Model Decay",
+   "url": "https://jeremycai.com/writing/new-model-decay",
+   "note": "Hacker News, 13 points"
   },
   {
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "note": "Hacker News, 223 points"
+   "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "note": "Hacker News, 17 points"
+  },
+  {
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "note": "Hacker News, 20 points"
   },
   {
    "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
-   "note": "Hacker News, 1166 points"
+   "note": "Hacker News, 1521 points"
   },
   {
-   "title": "C/C++: Faster Than Light Compiler",
-   "url": "https://rysana.com/ftlc",
-   "note": "Hacker News, 71 points"
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "note": "Hacker News, 41 points"
   },
   {
-   "title": "The Art of the Holzhausen",
-   "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-   "note": "Hacker News, 6 points"
+   "title": "Show HN: An ESP32 Car Gauge",
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "note": "Hacker News, 35 points"
   },
   {
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "note": "Hacker News, 128 points"
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "note": "Hacker News, 162 points"
   },
   {
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-   "note": "Hacker News, 140 points"
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "note": "Hacker News, 142 points"
   },
   {
-   "title": "We Built the Saturn V",
-   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-   "note": "Hacker News, 93 points"
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "note": "Hacker News, 7 points"
   },
   {
-   "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "note": "Hacker News, 229 points"
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "note": "Hacker News, 289 points"
   },
   {
-   "title": "Roughly Here: Finds where you are from network delay alone",
-   "url": "https://roughlyhere.com/",
-   "note": "Hacker News, 183 points"
+   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "note": "Lobsters"
   },
   {
    "title": "Publishing Git repos with a static site generator",
@@ -70,11 +75,6 @@
   {
    "title": "Glibc cbrt is not monotonic",
    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
    "note": "Lobsters"
   },
   {
@@ -88,8 +88,8 @@
    "note": "Lobsters"
   },
   {
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "title": "News/Merry Christmas 2026! NEVER SEEN",
+   "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
    "note": "Lobsters"
   },
   {
@@ -103,23 +103,23 @@
    "note": "dev.to"
   },
   {
-   "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
-   "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
-   "note": "dev.to"
-  },
-  {
    "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
    "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
    "note": "dev.to"
   },
   {
-   "title": "The Underrated Luxury of Having Time to Think.",
-   "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+   "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+   "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
    "note": "dev.to"
   },
   {
-   "title": "The Pillars of Cryptographic Security",
-   "url": "https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6",
+   "title": "Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step",
+   "url": "https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh",
+   "note": "dev.to"
+  },
+  {
+   "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+   "url": "https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0",
    "note": "dev.to"
   }
  ]
