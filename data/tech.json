@@ -1,70 +1,80 @@
 {
- "updated": "2026-12-27T23:43:30.463828+00:00",
+ "updated": "2026-12-28T06:03:36.645883+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "note": "Hacker News, 337 points"
+  },
+  {
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "note": "Hacker News, 125 points"
+  },
+  {
+   "title": "Pulling up the ladder, locking down the future",
    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "note": "Hacker News, 825 points"
+   "note": "Hacker News, 1300 points"
+  },
+  {
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "note": "Hacker News, 36 points"
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "note": "Hacker News, 753 points"
+  },
+  {
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "note": "Hacker News, 64 points"
+  },
+  {
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community",
+   "note": "Hacker News, 115 points"
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "note": "Hacker News, 85 points"
+  },
+  {
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "note": "Hacker News, 15 points"
   },
   {
    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
    "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "note": "Hacker News, 416 points"
+   "note": "Hacker News, 530 points"
   },
   {
-   "title": "Everything I know about arithmetic tensor geometry",
-   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-   "note": "Hacker News, 91 points"
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "note": "Hacker News, 64 points"
   },
   {
-   "title": "New Collision Attacks on SHA-512",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "note": "Hacker News, 524 points"
-  },
-  {
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "note": "Hacker News, 332 points"
-  },
-  {
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "note": "Hacker News, 299 points"
-  },
-  {
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "note": "Hacker News, 204 points"
-  },
-  {
-   "title": "Everything Wrong With Anubis('s default configuration)",
-   "url": "https://hackerdude.tech/vault/Anubis/",
-   "note": "Hacker News, 29 points"
-  },
-  {
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "note": "Hacker News, 436 points"
-  },
-  {
-   "title": "New stool test detects 90% of colorectal cancer cases",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-   "note": "Hacker News, 209 points"
-  },
-  {
-   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-   "note": "Hacker News, 36 points"
-  },
-  {
-   "title": "MASS: Music Assistant Shelf Selector",
-   "url": "https://beyondtheveg.co.uk/mass/",
-   "note": "Hacker News, 9 points"
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
+   "note": "Hacker News, 31 points"
   },
   {
    "title": "\"Goodbye, World!\" A funeral for coding",
    "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Windows 3.1 source code leaked",
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Dither Programming Language",
+   "url": "https://dither-lang.netlify.app/",
    "note": "Lobsters"
   },
   {
@@ -78,28 +88,18 @@
    "note": "Lobsters"
   },
   {
-   "title": "Windows 3.1 source code leaked",
-   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
    "note": "Lobsters"
   },
   {
-   "title": "conflagrate.software",
-   "url": "https://conflagrate.software",
-   "note": "Lobsters"
-  },
-  {
-   "title": "40C3: Model Citizens Streaming",
-   "url": "https://streaming.media.ccc.de/40c3",
-   "note": "Lobsters"
+   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+   "note": "dev.to"
   },
   {
    "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
-   "note": "dev.to"
-  },
-  {
-   "title": "🛡️ Meet the Armoured Adventurers",
-   "url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
    "note": "dev.to"
   },
   {
@@ -113,13 +113,13 @@
    "note": "dev.to"
   },
   {
-   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
-   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+   "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
+   "url": "https://dev.to/akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
    "note": "dev.to"
   },
   {
-   "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
-   "url": "https://dev.to/akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
+   "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+   "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
    "note": "dev.to"
   }
  ]
