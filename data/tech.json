@@ -1,125 +1,125 @@
 {
- "updated": "2026-12-28T06:03:36.645883+00:00",
+ "updated": "2026-12-28T16:24:01.347956+00:00",
  "ok": true,
  "items": [
   {
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "note": "Hacker News, 337 points"
+   "title": "OpenSSH 10.7 Released",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "note": "Hacker News, 253 points"
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "note": "Hacker News, 252 points"
+  },
+  {
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "note": "Hacker News, 1769 points"
+  },
+  {
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "note": "Hacker News, 107 points"
+  },
+  {
+   "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "note": "Hacker News, 652 points"
+  },
+  {
+   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "note": "Hacker News, 48 points"
   },
   {
    "title": "Writing Leads to Thinking",
    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "note": "Hacker News, 125 points"
+   "note": "Hacker News, 658 points"
   },
   {
-   "title": "Pulling up the ladder, locking down the future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "note": "Hacker News, 1300 points"
+   "title": "QBasically",
+   "url": "https://www.qbasically.com/",
+   "note": "Hacker News, 18 points"
   },
   {
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "url": "https://it.arizona.edu/incident",
-   "note": "Hacker News, 36 points"
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "note": "Hacker News, 82 points"
   },
   {
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "note": "Hacker News, 753 points"
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "note": "Hacker News, 667 points"
   },
   {
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "url": "https://news.ycombinator.com/item?id=51080177",
-   "note": "Hacker News, 64 points"
+   "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+   "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+   "note": "Hacker News, 8 points"
   },
   {
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "url": "https://status.ansible.community",
-   "note": "Hacker News, 115 points"
+   "title": "NetHack 5.0.1",
+   "url": "https://www.nethack.org/common/index.html",
+   "note": "Hacker News, 139 points"
   },
   {
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "note": "Hacker News, 85 points"
+   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "note": "Lobsters"
+  },
+  {
+   "title": "30 years on Linux, and where I'm going from there",
+   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Game of Trees moves into OpenBSD base, port removed",
+   "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+   "note": "Lobsters"
+  },
+  {
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+   "note": "Lobsters"
   },
   {
    "title": "FM Radio Cartridge for Game Boy",
    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-   "note": "Hacker News, 15 points"
-  },
-  {
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "note": "Hacker News, 530 points"
-  },
-  {
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "url": "https://arxiv.org/abs/2612.32252",
-   "note": "Hacker News, 64 points"
-  },
-  {
-   "title": "My Little Software Factory",
-   "url": "https://obryant.dev/p/little-software-factory/",
-   "note": "Hacker News, 31 points"
-  },
-  {
-   "title": "\"Goodbye, World!\" A funeral for coding",
-   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
    "note": "Lobsters"
   },
   {
-   "title": "Windows 3.1 source code leaked",
-   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "title": "youre telling me a QR coded this?",
+   "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
    "note": "Lobsters"
   },
   {
-   "title": "Dither Programming Language",
-   "url": "https://dither-lang.netlify.app/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Asahi Linux Progress Report: Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-   "url": "https://chunkofcoal.com/posts/gpu-json/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-   "note": "Lobsters"
-  },
-  {
-   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
-   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+   "title": "The Third Cup: Uneventful Days",
+   "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
    "note": "dev.to"
   },
   {
-   "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
-   "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+   "title": "Over 400 comments fixed my AI audit record",
+   "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
    "note": "dev.to"
   },
   {
-   "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-   "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+   "title": "Trying to Get Hired While AI Writes the Code?",
+   "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
    "note": "dev.to"
   },
   {
-   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+   "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
    "note": "dev.to"
   },
   {
-   "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
-   "url": "https://dev.to/akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
+   "title": "Nobody Writes Epitaphs Anymore",
+   "url": "https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9",
    "note": "dev.to"
   },
   {
-   "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
-   "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+   "title": "What happens when you resize a running DigitalOcean Droplet",
+   "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
    "note": "dev.to"
   }
  ]
