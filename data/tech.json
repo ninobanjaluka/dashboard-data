@@ -1,75 +1,75 @@
 {
- "updated": "2026-12-29T17:54:04.243564+00:00",
+ "updated": "2026-12-29T23:27:47.204367+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "note": "Hacker News, 840 points"
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "note": "Hacker News, 514 points"
   },
   {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "note": "Hacker News, 175 points"
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "note": "Hacker News, 176 points"
+  },
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "note": "Hacker News, 1450 points"
+  },
+  {
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "note": "Hacker News, 97 points"
   },
   {
    "title": "Europe's Electricity, Live",
    "url": "https://380kv.eu/",
-   "note": "Hacker News, 67 points"
+   "note": "Hacker News, 522 points"
   },
   {
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "note": "Hacker News, 525 points"
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "note": "Hacker News, 103 points"
   },
   {
-   "title": "Building language models from scratch [video]",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "note": "Hacker News, 53 points"
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "note": "Hacker News, 117 points"
   },
   {
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "url": "https://kantiai.com/",
-   "note": "Hacker News, 129 points"
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "note": "Hacker News, 34 points"
   },
   {
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "url": "https://github.com/constantterm/gln",
-   "note": "Hacker News, 176 points"
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "note": "Hacker News, 117 points"
   },
   {
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "note": "Hacker News, 481 points"
+   "title": "String operations are evil, pick a better data structure instead",
+   "url": "https://boppreh.com/strings",
+   "note": "Hacker News, 35 points"
   },
   {
-   "title": "Times the US military tried to shoot down the planet Venus",
-   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-   "note": "Hacker News, 237 points"
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "note": "Hacker News, 44 points"
   },
   {
-   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-   "note": "Hacker News, 130 points"
-  },
-  {
-   "title": "I put a 2048 game in front of fake admin routes; bots play it",
-   "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
-   "note": "Hacker News, 17 points"
-  },
-  {
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "note": "Hacker News, 1022 points"
-  },
-  {
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-   "note": "Lobsters"
+   "title": "EWM – Emacs Wayland Manager",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "note": "Hacker News, 84 points"
   },
   {
    "title": "Why is everyone excited to be unemployed?",
    "url": "https://foal.neocities.org/post/llm_programming",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
    "note": "Lobsters"
   },
   {
@@ -78,18 +78,18 @@
    "note": "Lobsters"
   },
   {
-   "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-   "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+   "title": "niri v26.12 released",
+   "url": "https://mastodon.online/@YaLTeR/117870110467920545",
    "note": "Lobsters"
   },
   {
-   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "title": "Building a statically typed shell",
+   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
    "note": "Lobsters"
   },
   {
-   "title": "HTML Cheat Sheet",
-   "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+   "title": "Nice Plaintext Formats",
+   "url": "https://aartaka.me/plaintext-formats.html",
    "note": "Lobsters"
   },
   {
@@ -108,18 +108,18 @@
    "note": "dev.to"
   },
   {
+   "title": "CI/CD is underrated",
+   "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+   "note": "dev.to"
+  },
+  {
    "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
    "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
    "note": "dev.to"
   },
   {
-   "title": "mouse click test",
-   "url": "https://dev.to/thethirdcup/mouse-click-test-3kig",
-   "note": "dev.to"
-  },
-  {
-   "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
-   "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+   "title": "My AI agent said it cleared two queues. It never made the call.",
+   "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
    "note": "dev.to"
   }
  ]
