@@ -1,56 +1,61 @@
 {
- "updated": "2026-12-28T14:52:19.546436+00:00",
+ "updated": "2026-12-29T13:59:34.583241+00:00",
  "ok": true,
  "items": [
   {
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 1,490 stars today"
-  },
-  {
-   "title": "Thysrael/Horizon",
-   "url": "https://github.com/Thysrael/Horizon",
-   "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. 1,851 stars today"
-  },
-  {
-   "title": "thisnick/agent-wechat",
-   "url": "https://github.com/thisnick/agent-wechat",
-   "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. 1,183 stars today"
+   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 2,028 stars today"
   },
   {
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
-   "note": "Autonomous Hacking Agent for Red Team. 1,547 stars today"
+   "note": "Autonomous Hacking Agent for Red Team. 2,514 stars today"
   },
   {
-   "title": "NVIDIA/warp",
-   "url": "https://github.com/NVIDIA/warp",
-   "note": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. 680 stars today"
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "note": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达. 1,223 stars today"
   },
   {
-   "title": "lusor-ai/lusor",
-   "url": "https://github.com/lusor-ai/lusor",
-   "note": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. 922 stars today"
+   "title": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "note": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端. 1,875 stars today"
   },
   {
-   "title": "google/or-tools",
-   "url": "https://github.com/google/or-tools",
-   "note": "Google's Operations Research tools:. 604 stars today"
+   "title": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "note": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. 222 stars today"
+  },
+  {
+   "title": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "note": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. 273 stars today"
   },
   {
    "title": "Panniantong/Agent-Reach",
    "url": "https://github.com/Panniantong/Agent-Reach",
-   "note": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. 2,228 stars today"
+   "note": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. 1,682 stars today"
   },
   {
-   "title": "opendatalab/MinerU",
-   "url": "https://github.com/opendatalab/MinerU",
-   "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. 1,076 stars today"
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "note": "Skills for Real Engineers. Straight from my .agents directory. 1,073 stars today"
   },
   {
-   "title": "sergebulaev/linkedin-skills",
-   "url": "https://github.com/sergebulaev/linkedin-skills",
-   "note": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. 911 stars today"
+   "title": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "note": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. 528 stars today"
+  },
+  {
+   "title": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "note": "We're rebuilding and open-sourcing the world’s software from scratch. 2,380 stars today"
+  },
+  {
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "note": "The agent that grows with you. 365 stars today"
   }
  ]
 }
