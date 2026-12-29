@@ -1,70 +1,80 @@
 {
- "updated": "2026-12-29T09:24:59.460547+00:00",
+ "updated": "2026-12-29T17:54:04.243564+00:00",
  "ok": true,
  "items": [
   {
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "note": "Hacker News, 840 points"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "note": "Hacker News, 175 points"
+  },
+  {
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "note": "Hacker News, 67 points"
+  },
+  {
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "note": "Hacker News, 525 points"
+  },
+  {
+   "title": "Building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "note": "Hacker News, 53 points"
+  },
+  {
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "note": "Hacker News, 129 points"
+  },
+  {
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "note": "Hacker News, 176 points"
+  },
+  {
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "note": "Hacker News, 481 points"
+  },
+  {
+   "title": "Times the US military tried to shoot down the planet Venus",
+   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+   "note": "Hacker News, 237 points"
+  },
+  {
+   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+   "note": "Hacker News, 130 points"
+  },
+  {
+   "title": "I put a 2048 game in front of fake admin routes; bots play it",
+   "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+   "note": "Hacker News, 17 points"
+  },
+  {
    "title": "Removing a fraud prevention test from Claude",
    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "note": "Hacker News, 570 points"
-  },
-  {
-   "title": "OpenRouter for Uncensored Models",
-   "url": "https://openuncensored.com",
-   "note": "Hacker News, 263 points"
-  },
-  {
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "note": "Hacker News, 586 points"
-  },
-  {
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "note": "Hacker News, 831 points"
-  },
-  {
-   "title": "What will enter the public domain in 2027?",
-   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "note": "Hacker News, 449 points"
-  },
-  {
-   "title": "Humane",
-   "url": "https://www.yanirnulman.com/humane",
-   "note": "Hacker News, 214 points"
-  },
-  {
-   "title": "rm -rf /usr (2011)",
-   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-   "note": "Hacker News, 81 points"
-  },
-  {
-   "title": "Major breach of Ansible's official registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "note": "Hacker News, 559 points"
-  },
-  {
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "note": "Hacker News, 218 points"
-  },
-  {
-   "title": "NetBSD: The operating system that refuses to retire",
-   "url": "https://yespress.io/netbsd",
-   "note": "Hacker News, 81 points"
-  },
-  {
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "note": "Hacker News, 1683 points"
-  },
-  {
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "note": "Hacker News, 943 points"
+   "note": "Hacker News, 1022 points"
   },
   {
    "title": "Linux man-pages are no longer maintained due to lack of funding",
    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Why is everyone excited to be unemployed?",
+   "url": "https://foal.neocities.org/post/llm_programming",
+   "note": "Lobsters"
+  },
+  {
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
    "note": "Lobsters"
   },
   {
@@ -78,24 +88,9 @@
    "note": "Lobsters"
   },
   {
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "note": "Lobsters"
-  },
-  {
-   "title": "youre telling me a QR coded this?",
-   "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-   "note": "Lobsters"
-  },
-  {
    "title": "HTML Cheat Sheet",
    "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
    "note": "Lobsters"
-  },
-  {
-   "title": "Trying to Get Hired While AI Writes the Code?",
-   "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
-   "note": "dev.to"
   },
   {
    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
@@ -103,8 +98,13 @@
    "note": "dev.to"
   },
   {
-   "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
-   "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+   "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+   "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+   "note": "dev.to"
+  },
+  {
+   "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+   "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
    "note": "dev.to"
   },
   {
@@ -113,13 +113,13 @@
    "note": "dev.to"
   },
   {
-   "title": "Hand Out a Link, Approve Your Beta Testers Later",
-   "url": "https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88",
+   "title": "mouse click test",
+   "url": "https://dev.to/thethirdcup/mouse-click-test-3kig",
    "note": "dev.to"
   },
   {
-   "title": "Sometimes, the best learning resource is another curious person.",
-   "url": "https://dev.to/embedded/sometimes-the-best-learning-resource-is-another-curious-person-3g0h",
+   "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+   "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
    "note": "dev.to"
   }
  ]
