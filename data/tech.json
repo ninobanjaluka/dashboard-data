@@ -1,70 +1,70 @@
 {
- "updated": "2026-12-29T01:46:44.776147+00:00",
+ "updated": "2026-12-29T09:24:59.460547+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "note": "Hacker News, 1201 points"
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "note": "Hacker News, 570 points"
   },
   {
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-   "note": "Hacker News, 602 points"
-  },
-  {
-   "title": "Check if Claude's trojan ran on your device",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "note": "Hacker News, 673 points"
-  },
-  {
-   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-   "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-   "note": "Hacker News, 12 points"
-  },
-  {
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "note": "Hacker News, 590 points"
-  },
-  {
-   "title": "What will enter the public domain in 2027?",
-   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "note": "Hacker News, 286 points"
-  },
-  {
-   "title": "Major breach of Ansible's official registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "note": "Hacker News, 439 points"
-  },
-  {
-   "title": "Springer Nature websites offline for days after cyberattack",
-   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-   "note": "Hacker News, 15 points"
+   "title": "OpenRouter for Uncensored Models",
+   "url": "https://openuncensored.com",
+   "note": "Hacker News, 263 points"
   },
   {
    "title": "The Mind of a DeepSeek Engineer",
    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "note": "Hacker News, 281 points"
+   "note": "Hacker News, 586 points"
+  },
+  {
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "note": "Hacker News, 831 points"
+  },
+  {
+   "title": "What will enter the public domain in 2027?",
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "note": "Hacker News, 449 points"
+  },
+  {
+   "title": "Humane",
+   "url": "https://www.yanirnulman.com/humane",
+   "note": "Hacker News, 214 points"
+  },
+  {
+   "title": "rm -rf /usr (2011)",
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "note": "Hacker News, 81 points"
+  },
+  {
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "note": "Hacker News, 559 points"
   },
   {
    "title": "The recovery of the Morris Worm's original source code, after 38 years",
    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "note": "Hacker News, 75 points"
+   "note": "Hacker News, 218 points"
   },
   {
-   "title": "Lockfree Programming: A Mental Model",
-   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-   "note": "Hacker News, 37 points"
+   "title": "NetBSD: The operating system that refuses to retire",
+   "url": "https://yespress.io/netbsd",
+   "note": "Hacker News, 81 points"
   },
   {
-   "title": "OpenSSH 10.7",
-   "url": "https://www.openssh.org/releasenotes.html",
-   "note": "Hacker News, 515 points"
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "note": "Hacker News, 1683 points"
   },
   {
-   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "note": "Hacker News, 943 points"
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
    "note": "Lobsters"
   },
   {
@@ -73,23 +73,23 @@
    "note": "Lobsters"
   },
   {
+   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "note": "Lobsters"
+  },
+  {
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "note": "Lobsters"
+  },
+  {
    "title": "youre telling me a QR coded this?",
    "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
    "note": "Lobsters"
   },
   {
-   "title": "30 years on Linux, and where I'm going from there",
-   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Game of Trees moves into OpenBSD base, port removed",
-   "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
-   "note": "Lobsters"
-  },
-  {
-   "title": "OpenSSH: 10.7",
-   "url": "https://www.openssh.org/releasenotes.html",
+   "title": "HTML Cheat Sheet",
+   "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
    "note": "Lobsters"
   },
   {
@@ -98,28 +98,28 @@
    "note": "dev.to"
   },
   {
-   "title": "The Third Cup: Uneventful Days",
-   "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
+   "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+   "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "note": "dev.to"
   },
   {
-   "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
-   "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+   "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+   "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
    "note": "dev.to"
   },
   {
-   "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
-   "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+   "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+   "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
    "note": "dev.to"
   },
   {
-   "title": "Finding a fair café to meet at on Sofia's transit",
-   "url": "https://dev.to/remdore/finding-a-fair-cafe-to-meet-at-on-sofias-transit-5bjh",
+   "title": "Hand Out a Link, Approve Your Beta Testers Later",
+   "url": "https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88",
    "note": "dev.to"
   },
   {
-   "title": "Billy Debug needs testers: will you play it with me?",
-   "url": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
+   "title": "Sometimes, the best learning resource is another curious person.",
+   "url": "https://dev.to/embedded/sometimes-the-best-learning-resource-is-another-curious-person-3g0h",
    "note": "dev.to"
   }
  ]
