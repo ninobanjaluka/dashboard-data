@@ -1,70 +1,90 @@
 {
- "updated": "2026-12-30T14:06:47.203956+00:00",
+ "updated": "2026-12-30T20:45:01.906738+00:00",
  "ok": true,
  "items": [
   {
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "note": "Hacker News, 611 points"
+  },
+  {
+   "title": "RSS is the best social media network/platform/protocol",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "note": "Hacker News, 50 points"
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "note": "Hacker News, 423 points"
+  },
+  {
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "url": "https://news.ycombinator.com/item?id=51090202",
-   "note": "Hacker News, 559 points"
+   "note": "Hacker News, 998 points"
   },
   {
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "title": "Down the USB-C rabbit hole",
+   "url": "https://chuck.is/usb-c/",
+   "note": "Hacker News, 210 points"
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "note": "Hacker News, 215 points"
+  },
+  {
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "note": "Hacker News, 263 points"
+  },
+  {
+   "title": "Hollowing out the entirety of society and economy",
+   "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+   "note": "Hacker News, 50 points"
+  },
+  {
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "note": "Hacker News, 15 points"
+  },
+  {
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "note": "Hacker News, 16 points"
+  },
+  {
+   "title": "A list of websites that are closed for the holidays",
    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-   "note": "Hacker News, 129 points"
+   "note": "Hacker News, 339 points"
   },
   {
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "note": "Hacker News, 1226 points"
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "note": "Hacker News, 17 points"
   },
   {
-   "title": "Why is it so hard to buy things that work? (2022)",
-   "url": "https://danluu.com/nothing-works/",
-   "note": "Hacker News, 77 points"
+   "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+   "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+   "note": "Lobsters"
   },
   {
-   "title": "A fast, formally verified, and trustworthy Wasm compiler",
-   "url": "https://arxiv.org/abs/2612.42643",
-   "note": "Hacker News, 121 points"
+   "title": "Upgrading SSH keys",
+   "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+   "note": "Lobsters"
   },
   {
-   "title": "Ask HN: Best short but information dense books?",
-   "url": "https://news.ycombinator.com/item?id=51109767",
-   "note": "Hacker News, 668 points"
+   "title": "The story of my reward check from Don Knuth",
+   "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+   "note": "Lobsters"
   },
   {
-   "title": "Beating Neural Nets with Code",
-   "url": "https://trinkle23897.github.io/beating-neural-nets/",
-   "note": "Hacker News, 174 points"
+   "title": "Why I love Julia",
+   "url": "https://blog.ofdisorder.de/blogs/006.html",
+   "note": "Lobsters"
   },
   {
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "note": "Hacker News, 825 points"
-  },
-  {
-   "title": "Europe's Electricity, Live",
-   "url": "https://380kv.eu/",
-   "note": "Hacker News, 813 points"
-  },
-  {
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-   "note": "Hacker News, 57 points"
-  },
-  {
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "note": "Hacker News, 318 points"
-  },
-  {
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "note": "Hacker News, 348 points"
-  },
-  {
-   "title": "glibc local privilege escalation bug",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "title": "String operations are evil (2025)",
+   "url": "https://boppreh.com/strings",
    "note": "Lobsters"
   },
   {
@@ -73,43 +93,18 @@
    "note": "Lobsters"
   },
   {
-   "title": "Why is everyone excited to be unemployed?",
-   "url": "https://foal.neocities.org/post/llm_programming",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-   "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "note": "Lobsters"
-  },
-  {
-   "title": "niri v26.12 released",
-   "url": "https://mastodon.online/@YaLTeR/117870110467920545",
-   "note": "Lobsters"
-  },
-  {
    "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
    "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
    "note": "dev.to"
   },
   {
-   "title": "My AI agent said it cleared two queues. It never made the call.",
-   "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+   "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+   "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
    "note": "dev.to"
   },
   {
-   "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
-   "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
-   "note": "dev.to"
-  },
-  {
-   "title": "OpenAI's researchers couldn't say what their own AI agents decided",
-   "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+   "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
+   "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj",
    "note": "dev.to"
   },
   {
@@ -118,8 +113,13 @@
    "note": "dev.to"
   },
   {
-   "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
-   "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+   "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+   "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+   "note": "dev.to"
+  },
+  {
+   "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+   "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
    "note": "dev.to"
   }
  ]
