@@ -1,66 +1,76 @@
 {
- "updated": "2026-12-30T06:02:13.456015+00:00",
+ "updated": "2026-12-30T14:06:47.203956+00:00",
  "ok": true,
  "items": [
   {
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "url": "https://news.ycombinator.com/item?id=51090202",
+   "note": "Hacker News, 559 points"
+  },
+  {
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "note": "Hacker News, 129 points"
+  },
+  {
    "title": "A 26-year-old glibc bug that gives you root without a password",
    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "note": "Hacker News, 951 points"
+   "note": "Hacker News, 1226 points"
+  },
+  {
+   "title": "Why is it so hard to buy things that work? (2022)",
+   "url": "https://danluu.com/nothing-works/",
+   "note": "Hacker News, 77 points"
+  },
+  {
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "url": "https://arxiv.org/abs/2612.42643",
+   "note": "Hacker News, 121 points"
   },
   {
    "title": "Ask HN: Best short but information dense books?",
    "url": "https://news.ycombinator.com/item?id=51109767",
-   "note": "Hacker News, 450 points"
+   "note": "Hacker News, 668 points"
   },
   {
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "note": "Hacker News, 219 points"
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "note": "Hacker News, 174 points"
   },
   {
-   "title": "France's National Assembly website defaced",
-   "url": "https://www.assemblee-nationale.fr/",
-   "note": "Hacker News, 52 points"
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "note": "Hacker News, 825 points"
   },
   {
    "title": "Europe's Electricity, Live",
    "url": "https://380kv.eu/",
-   "note": "Hacker News, 648 points"
+   "note": "Hacker News, 813 points"
+  },
+  {
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "note": "Hacker News, 57 points"
+  },
+  {
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "note": "Hacker News, 318 points"
   },
   {
    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "note": "Hacker News, 254 points"
+   "note": "Hacker News, 348 points"
   },
   {
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "note": "Hacker News, 199 points"
+   "title": "glibc local privilege escalation bug",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "note": "Lobsters"
   },
   {
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-   "note": "Hacker News, 445 points"
-  },
-  {
-   "title": "Why is everyone making the same game?",
-   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-   "note": "Hacker News, 440 points"
-  },
-  {
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "note": "Hacker News, 203 points"
-  },
-  {
-   "title": "A £6 radar motion sensor that detects people through a closed door",
-   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-   "note": "Hacker News, 122 points"
-  },
-  {
-   "title": "Unauthorized exfiltration from a testing environment",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "note": "Hacker News, 1618 points"
+   "title": "I'm Leaving GitHub, Personally",
+   "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+   "note": "Lobsters"
   },
   {
    "title": "Why is everyone excited to be unemployed?",
@@ -68,18 +78,13 @@
    "note": "Lobsters"
   },
   {
+   "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+   "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+   "note": "Lobsters"
+  },
+  {
    "title": "The next wave of software innovation will come from removing layers",
    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "glibc local privilege escalation bug",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
    "note": "Lobsters"
   },
   {
@@ -88,23 +93,18 @@
    "note": "Lobsters"
   },
   {
-   "title": "Building a statically typed shell",
-   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "CI/CD is underrated",
-   "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-   "note": "dev.to"
-  },
-  {
-   "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
-   "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
+   "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+   "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
    "note": "dev.to"
   },
   {
    "title": "My AI agent said it cleared two queues. It never made the call.",
    "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+   "note": "dev.to"
+  },
+  {
+   "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+   "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
    "note": "dev.to"
   },
   {
@@ -118,8 +118,8 @@
    "note": "dev.to"
   },
   {
-   "title": "When Content Becomes Abundant, What Happens to Its Value?",
-   "url": "https://dev.to/yonka/when-content-becomes-abundant-what-happens-to-its-value-4b45",
+   "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+   "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
    "note": "dev.to"
   }
  ]
