@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-30T20:45:01.906738+00:00",
+ "updated": "2026-12-31T02:30:56.796647+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Ladybird is now available for Windows",
-   "url": "https://ladybird.org/posts/windows-alpha/",
-   "note": "Hacker News, 611 points"
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "note": "Hacker News, 315 points"
   },
   {
-   "title": "RSS is the best social media network/platform/protocol",
-   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-   "note": "Hacker News, 50 points"
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "note": "Hacker News, 946 points"
   },
   {
    "title": "How LLMs work, an intuitive and visual guide",
    "url": "https://www.jonathanlhuang.com/llms/",
-   "note": "Hacker News, 423 points"
+   "note": "Hacker News, 766 points"
   },
   {
-   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "url": "https://news.ycombinator.com/item?id=51090202",
-   "note": "Hacker News, 998 points"
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "note": "Hacker News, 155 points"
+  },
+  {
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "note": "Hacker News, 108 points"
   },
   {
    "title": "Down the USB-C rabbit hole",
    "url": "https://chuck.is/usb-c/",
-   "note": "Hacker News, 210 points"
+   "note": "Hacker News, 325 points"
   },
   {
    "title": "Shrooms.md – recreational drugs for your agent",
    "url": "https://github.com/xraymemory/shrooms.md",
-   "note": "Hacker News, 215 points"
+   "note": "Hacker News, 412 points"
   },
   {
-   "title": "SpaceX covertly used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "note": "Hacker News, 263 points"
+   "title": "Why I love Julia",
+   "url": "https://blog.ofdisorder.de/blogs/006.html",
+   "note": "Hacker News, 55 points"
   },
   {
-   "title": "Hollowing out the entirety of society and economy",
-   "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-   "note": "Hacker News, 50 points"
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "note": "Hacker News, 62 points"
   },
   {
-   "title": "Past Imperfect: The art of telling the full story",
-   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-   "note": "Hacker News, 15 points"
+   "title": "Running Windows NT on a PlayStation 2",
+   "url": "https://rgsilva.com/blog/ps2-nt/",
+   "note": "Hacker News, 44 points"
   },
   {
-   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-   "url": "https://massr.net/maths/two-synthetic-rh/",
-   "note": "Hacker News, 16 points"
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "note": "Hacker News, 45 points"
   },
   {
-   "title": "A list of websites that are closed for the holidays",
-   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-   "note": "Hacker News, 339 points"
-  },
-  {
-   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-   "note": "Hacker News, 17 points"
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "note": "Hacker News, 333 points"
   },
   {
    "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
@@ -73,23 +73,23 @@
    "note": "Lobsters"
   },
   {
+   "title": "I just stole $960 from the lemmy.1095.me spambots",
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "note": "Lobsters"
+  },
+  {
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Drawing 2D SDFs as if they were vector shapes",
+   "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+   "note": "Lobsters"
+  },
+  {
    "title": "The story of my reward check from Don Knuth",
    "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Why I love Julia",
-   "url": "https://blog.ofdisorder.de/blogs/006.html",
-   "note": "Lobsters"
-  },
-  {
-   "title": "String operations are evil (2025)",
-   "url": "https://boppreh.com/strings",
-   "note": "Lobsters"
-  },
-  {
-   "title": "I'm Leaving GitHub, Personally",
-   "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
    "note": "Lobsters"
   },
   {
@@ -108,18 +108,18 @@
    "note": "dev.to"
   },
   {
-   "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
-   "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
-   "note": "dev.to"
-  },
-  {
-   "title": "My agent team costs 3.3x one chat. Here is what it bought.",
-   "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
-   "note": "dev.to"
-  },
-  {
    "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
    "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+   "note": "dev.to"
+  },
+  {
+   "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+   "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921",
+   "note": "dev.to"
+  },
+  {
+   "title": "Assume the prompt injection works: building an AWS ops agent that can't do damage",
+   "url": "https://dev.to/aws-builders/assume-the-prompt-injection-works-building-an-aws-ops-agent-that-cant-do-damage-2mom",
    "note": "dev.to"
   }
  ]
