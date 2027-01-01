@@ -1,61 +1,81 @@
 {
- "updated": "2026-12-31T13:29:50.529388+00:00",
+ "updated": "2027-01-01T13:58:26.725299+00:00",
  "ok": true,
  "items": [
   {
-   "title": "0x0funky/agent-sprite-forge",
-   "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. 1,251 stars today"
+   "title": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. 1,568 stars today"
   },
   {
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
-   "note": "Skills for Real Engineers. Straight from my .agents directory. 1,482 stars today"
-  },
-  {
-   "title": "KeygraphHQ/shannon",
-   "url": "https://github.com/KeygraphHQ/shannon",
-   "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. 178 stars today"
-  },
-  {
-   "title": "opendatalab/MinerU",
-   "url": "https://github.com/opendatalab/MinerU",
-   "note": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. 971 stars today"
-  },
-  {
-   "title": "soxoj/maigret",
-   "url": "https://github.com/soxoj/maigret",
-   "note": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites. 134 stars today"
+   "note": "Skills for Real Engineers. Straight from my .agents directory. 1,052 stars today"
   },
   {
    "title": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
-   "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 1,192 stars today"
+   "note": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 912 stars today"
   },
   {
-   "title": "shinyobjectz/raea",
-   "url": "https://github.com/shinyobjectz/raea",
-   "note": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. 1,489 stars today"
+   "title": "t8y2/motty",
+   "url": "https://github.com/t8y2/motty",
+   "note": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. 160 stars today"
   },
   {
-   "title": "hatchet-dev/hatchet",
-   "url": "https://github.com/hatchet-dev/hatchet",
-   "note": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows. 22 stars today"
-  },
-  {
-   "title": "bytedance/deer-flow",
-   "url": "https://github.com/bytedance/deer-flow",
-   "note": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. 329 stars today"
-  },
-  {
-   "title": "physicsdolphin/nv-uefi-unlocker",
-   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-   "note": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. 1,777 stars today"
+   "title": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "note": "Hundreds of models & providers. One command to find what runs on your hardware. 37 stars today"
   },
   {
    "title": "OpenBMB/MiniCPM-o",
    "url": "https://github.com/OpenBMB/MiniCPM-o",
-   "note": "See, listen, and speak while thinking and acting. 208 stars today"
+   "note": "See, listen, and speak while thinking and acting. 365 stars today"
+  },
+  {
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. 450 stars today"
+  },
+  {
+   "title": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "note": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites. 683 stars today"
+  },
+  {
+   "title": "google/osv-scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "note": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev. 160 stars today"
+  },
+  {
+   "title": "LadybirdBrowser/ladybird",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "note": "Truly independent web browser. 168 stars today"
+  },
+  {
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "note": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. 336 stars today"
+  },
+  {
+   "title": "huggingface/speech-to-speech",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "note": "Build voice agents with open-source models. 258 stars today"
+  },
+  {
+   "title": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "note": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows. 313 stars today"
+  },
+  {
+   "title": "NVIDIA/SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "note": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository. 153 stars today"
+  },
+  {
+   "title": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "note": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. 374 stars today"
   }
  ]
 }
