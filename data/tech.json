@@ -1,70 +1,85 @@
 {
- "updated": "2027-01-01T12:38:51.464518+00:00",
+ "updated": "2027-01-01T21:16:27.711833+00:00",
  "ok": true,
  "items": [
   {
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-   "url": "https://github.com/openai/codex/issues/71902",
-   "note": "Hacker News, 519 points"
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "note": "Hacker News, 438 points"
   },
   {
-   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "url": "https://thelastshelf.org/",
-   "note": "Hacker News, 668 points"
+   "title": "OoOpsie: A new project from Matt Godbolt",
+   "url": "https://ooopsie.dev/#program=sum-array",
+   "note": "Hacker News, 257 points"
   },
   {
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "note": "Hacker News, 108 points"
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "note": "Hacker News, 750 points"
   },
   {
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-   "note": "Hacker News, 251 points"
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "note": "Hacker News, 189 points"
   },
   {
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "note": "Hacker News, 908 points"
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "note": "Hacker News, 285 points"
   },
   {
-   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "url": "https://news.ycombinator.com/item?id=51139671",
-   "note": "Hacker News, 701 points"
+   "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "note": "Hacker News, 18 points"
   },
   {
-   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-   "url": "https://github.com/ianchitdas/Cadence",
-   "note": "Hacker News, 15 points"
+   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+   "url": "https://www.heliosinc.ai/engineer",
+   "note": "Hacker News, 1 points"
   },
   {
-   "title": "Tell HN: You can't ever change your Anthropic email",
-   "url": "https://news.ycombinator.com/item?id=51145835",
+   "title": "Fil-C's Legacy Capability Models",
+   "url": "https://fil-c.org/legacy_capability_models",
+   "note": "Hacker News, 26 points"
+  },
+  {
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
    "note": "Hacker News, 11 points"
   },
   {
-   "title": "Bliss lies on the other side of boredom",
-   "url": "https://www.henrikkarlsson.xyz/p/boredom",
-   "note": "Hacker News, 165 points"
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "note": "Hacker News, 185 points"
   },
   {
-   "title": "Squid reveal a different evolutionary route to complex nervous systems",
-   "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-   "note": "Hacker News, 126 points"
+   "title": "Chongqing on Cyberpunk 35mm",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "note": "Hacker News, 160 points"
   },
   {
-   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-   "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-   "note": "Hacker News, 95 points"
-  },
-  {
-   "title": "Optimus Gen 3 plays soccer [video]",
-   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-   "note": "Hacker News, 177 points"
+   "title": "The Bell: A Muon Detecting Christmas Ornament",
+   "url": "https://github.com/idlehandsdev/the-bell",
+   "note": "Hacker News, 96 points"
   },
   {
    "title": "The Mac I Want is Linux",
    "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "What are you doing this weekend?",
+   "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Qubes virtio-gpu Technical Preview",
+   "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Doing more with less in the age of AI",
+   "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
    "note": "Lobsters"
   },
   {
@@ -73,44 +88,9 @@
    "note": "Lobsters"
   },
   {
-   "title": "Sysadmins: Just use RSA-4096 and stop caring",
-   "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+   "title": "Functor, Applicative, Monad",
+   "url": "https://vitez.me/functor-applicative-monad",
    "note": "Lobsters"
-  },
-  {
-   "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
-   "url": "https://mstdn.ca/@jmcneill/117878391142282560",
-   "note": "Lobsters"
-  },
-  {
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Building a tiny proof checker",
-   "url": "https://bernsteinbear.com/blog/tiny-proof/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-   "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb",
-   "note": "dev.to"
-  },
-  {
-   "title": "Monthly Dev Report: GRAND FINALE",
-   "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
-   "note": "dev.to"
-  },
-  {
-   "title": "Open source got me 0 contributors. Going private got me 130 users",
-   "url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
-   "note": "dev.to"
-  },
-  {
-   "title": "Happy New Year 2027 ☕ A Thank You, a Story and a Request to The Startup Cafe",
-   "url": "https://dev.to/startupcafe/happy-new-year-2027-a-thank-you-a-story-and-a-request-to-the-startup-cafe-1idd",
-   "note": "dev.to"
   },
   {
    "title": "I Turned 102 DEV Posts Into an Interactive Chinese Handscroll. The Last Page Is Yours.",
@@ -118,8 +98,28 @@
    "note": "dev.to"
   },
   {
+   "title": "6 New Year's Resolutions for a Developer Who Can't Slow Down",
+   "url": "https://dev.to/sylwia-lask/6-new-years-resolutions-for-a-developer-who-cant-slow-down-3g86",
+   "note": "dev.to"
+  },
+  {
    "title": "6 months in: thank you, DEV, and the over 10,000 of you",
    "url": "https://dev.to/ndcodes/6-months-in-thank-you-dev-and-the-over-10000-of-you-34dn",
+   "note": "dev.to"
+  },
+  {
+   "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+   "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+   "note": "dev.to"
+  },
+  {
+   "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+   "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+   "note": "dev.to"
+  },
+  {
+   "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+   "url": "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
    "note": "dev.to"
   }
  ]
