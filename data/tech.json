@@ -1,66 +1,66 @@
 {
- "updated": "2027-01-02T02:38:20.630745+00:00",
+ "updated": "2027-01-02T11:20:06.590685+00:00",
  "ok": true,
  "items": [
   {
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "note": "Hacker News, 562 points"
+  },
+  {
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "note": "Hacker News, 283 points"
+  },
+  {
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "note": "Hacker News, 83 points"
+  },
+  {
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
-   "note": "Hacker News, 299 points"
+   "note": "Hacker News, 578 points"
   },
   {
-   "title": "TRELLIS.3",
-   "url": "https://microsoft.github.io/TRELLIS.3/",
-   "note": "Hacker News, 701 points"
+   "title": "Universities are dead. You just haven't noticed yet",
+   "url": "https://dusted.codes/universities-are-already-dead",
+   "note": "Hacker News, 15 points"
   },
   {
-   "title": "OpenAudible has been discontinued",
-   "url": "https://openaudible.org/",
-   "note": "Hacker News, 34 points"
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "note": "Hacker News, 194 points"
   },
   {
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-   "url": "https://ooopsie.dev/",
-   "note": "Hacker News, 173 points"
-  },
-  {
-   "title": "Vim flaw allows Linux, macOS command execution when opening files",
-   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-   "note": "Hacker News, 128 points"
-  },
-  {
-   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-   "note": "Hacker News, 165 points"
-  },
-  {
-   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-   "url": "https://www.petervijeh.com/projects/iran-strike",
-   "note": "Hacker News, 71 points"
-  },
-  {
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "url": "https://arxiv.org/abs/2612.49265",
-   "note": "Hacker News, 155 points"
+   "title": "3D printing: How we print our own server parts",
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "note": "Hacker News, 150 points"
   },
   {
    "title": "2026 in LLMs: The year of tools in a loop",
    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "note": "Hacker News, 19 points"
+   "note": "Hacker News, 284 points"
   },
   {
-   "title": "What if the bottleneck is software demand, not supply?",
-   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "note": "Hacker News, 489 points"
+   "title": "How many hours does it take to make a friend?",
+   "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+   "note": "Hacker News, 67 points"
   },
   {
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "note": "Hacker News, 895 points"
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "note": "Hacker News, 811 points"
   },
   {
-   "title": "Is there anything left in the dream of cold fusion?",
-   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-   "note": "Hacker News, 68 points"
+   "title": "My 250-kilowatt home radar system",
+   "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+   "note": "Hacker News, 71 points"
+  },
+  {
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "note": "Hacker News, 247 points"
   },
   {
    "title": "Agents Don’t Hallucinate",
@@ -73,23 +73,23 @@
    "note": "Lobsters"
   },
   {
+   "title": "meta: Add a neutral \"I disagree\" flag",
+   "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+   "note": "Lobsters"
+  },
+  {
+   "title": "a busy three months",
+   "url": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+   "note": "Lobsters"
+  },
+  {
+   "title": "Exposing the \"Blood\" language as marketing trash",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "note": "Lobsters"
+  },
+  {
    "title": "The Mac I Want is Linux",
    "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Qubes virtio-gpu Technical Preview",
-   "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-   "note": "Lobsters"
-  },
-  {
-   "title": "What are you doing this weekend?",
-   "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
-   "note": "Lobsters"
-  },
-  {
-   "title": "Functor, Applicative, Monad",
-   "url": "https://vitez.me/functor-applicative-monad",
    "note": "Lobsters"
   },
   {
@@ -103,8 +103,8 @@
    "note": "dev.to"
   },
   {
-   "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
-   "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+   "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+   "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50",
    "note": "dev.to"
   },
   {
@@ -113,8 +113,8 @@
    "note": "dev.to"
   },
   {
-   "title": "Dev Opportunity Radar #32: $500K YC Funding, AI Safety Fellowship, Kaggle's $50K Agent Challenge",
-   "url": "https://dev.to/devengers/dev-opportunity-radar-32-500k-yc-funding-ai-safety-fellowship-kaggles-50k-agent-challenge-b61",
+   "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+   "url": "https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck",
    "note": "dev.to"
   },
   {
